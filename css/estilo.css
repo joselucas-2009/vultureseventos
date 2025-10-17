@@ -1,0 +1,80 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --preto: #000000;
+    --branco: #FFFFFF;
+    --ciano: #00BBFF;
+    --dourado-escuro: #6C6730;
+    --vermelho: #FF0000;
+    --cinza: #3B3B3B;
+    --fonte-geral: "Geologica", sans-serif;
+}
+body{
+    background-color: black;
+    font-family: var(--fonte-geral);
+}
+header{
+    justify-content: center;
+}
+nav{
+    margin: 30px 30px;
+    display: flex;
+    justify-content: center;
+}
+#header{
+    display: grid;
+    text-align: center;
+}
+.banner{
+    background-image: url(../imagens/banner.png);
+    color: white;
+}
+#galeria{
+    background-color: #FFFFFF;
+    padding: 50px;;
+}
+.azul{
+    color: #00BBFF;
+}
+#cinza{
+    border-radius: 20px;
+    background-color: #3B3B3B;
+    color: #FFFFFF;
+}
+
+li :hover{
+    color: white;
+}
+#sobrenos{
+    background-color: white;
+    text-align: center;
+}
+#sobre{
+    background-color: #FFFFFF;
+    text-align: center;
+}
+#servicos{
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+    margin:10px;
+}
+#servicos2{
+    display: grid;
+    margin: 50px;
+    grid-template-columns: repeat(3,1fr);
+}
+.cor1{
+    color: #6C6730;
+}
+.cor2{
+    color: #FF0000;
+}
+#contate{
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 5px;
+}
